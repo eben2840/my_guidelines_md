@@ -2,21 +2,21 @@
 
 ## Purpose
 
-These rules protect users, credentials, and sensitive data.
+These rules protect users, credentials, sensitive data, and production systems.
 
-## Rules
+## Security Topics
 
-- Never commit secrets, tokens, passwords, or private keys.
-- Do not log authentication tokens or patient-sensitive data.
-- Keep environment-specific values in configuration.
-- Avoid hardcoded production credentials.
-- Use secure storage for sensitive runtime credentials where appropriate.
-- Validate external input before using it.
-- Avoid exposing stack traces directly to end users.
-- Use HTTPS for production endpoints.
-- Keep cleartext HTTP limited to local development when unavoidable.
-- Review API calls for authorization and data exposure risks.
+- Secrets and credentials.
+- Sensitive data logging.
+- Environment configuration.
+- Production credentials.
+- Secure runtime storage.
+- External input validation.
+- User-facing error exposure.
+- HTTPS and transport security.
+- Local cleartext HTTP usage.
+- API authorization and data exposure.
 
-## Sensitive Data
+## Expected Outcome
 
-Treat patient data, authentication data, and webhook URLs as sensitive. They should be handled carefully in logs, errors, screenshots, and documentation.
+Security decisions should be explicit, reviewable, and safe for users and sensitive data.
